@@ -77,9 +77,28 @@ Developed a three-page interactive dashboard:
 - **Genre & Platform Analysis:** Genre distribution, platform performance, and sales comparisons.
 - **Regional & Publisher Analysis:** Regional sales patterns, publisher performance, and top-selling games.
 
-## 📊 Dashboard Preview
+## 📊 Power BI Dashboard
 
-*Add your three dashboard screenshots here.*
+The interactive dashboard consists of three pages, each focusing on a different aspect of video game sales.
+
+### 1. Sales Performance Overview
+
+Provides an overview of overall sales performance, including key metrics, yearly sales trends, platform performance, and regional sales distribution.
+
+![Sales Performance Overview](images/Overview.png)
+
+### 2. Genre & Platform Analysis
+
+Explores sales performance across different game genres and platforms, identifying popular genres, best-selling games, and platform performance.
+
+![Genre and Platform Analysis](images/Genre_Platform.png)
+
+### 3. Regional & Publisher Analysis
+
+Analyzes publisher performance, regional sales distribution, and the best-selling games across different geographical markets.
+
+![Regional and Publisher Analysis](images/Regional_Publisher.png)
+
 
 ## 💡 Key Business Insights
 
